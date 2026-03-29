@@ -1,0 +1,36 @@
+{
+  "brand": "PublAI",
+  "type": "network-pulse",
+  "description": "Network graph logo with undulating node pulses using spring physics. Central 'P' lettermark surrounded by interconnected nodes representing AI transformation.",
+  "colors": {
+    "primary": "#61BA5E",
+    "primaryLight": "#7DD47A",
+    "background": "#0D0D0D",
+    "text": "#FFFFFF",
+    "connections": "rgba(97, 186, 94, 0.3)"
+  },
+  "animation": {
+    "type": "undulate",
+    "engine": "anime.js / remotion-spring",
+    "pulseSpeed": 0.08,
+    "phaseOffsets": [0, 1.2, 2.4, 3.6],
+    "nodeCount": 5,
+    "connectionCount": 5,
+    "entryAnimation": "spring-scale",
+    "entryConfig": { "damping": 16, "stiffness": 60 }
+  },
+  "svg": {
+    "viewBox": "0 0 80 80",
+    "nodes": [
+      { "cx": 20, "cy": 20, "r": 5, "role": "input" },
+      { "cx": 60, "cy": 20, "r": 5, "role": "input" },
+      { "cx": 40, "cy": 50, "r": 7, "role": "center" },
+      { "cx": 20, "cy": 65, "r": 4, "role": "output" },
+      { "cx": 60, "cy": 65, "r": 4, "role": "output" }
+    ],
+    "connections": [
+      [0, 2], [1, 2], [2, 3], [2, 4], [0, 1]
+    ],
+    "lettermark": { "char": "P", "x": 40, "y": 55, "fontSize": 18, "fontFamily": "Playfair Display, serif" }
+  }
+}
